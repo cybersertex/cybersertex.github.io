@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="48%" cy="50%" r="56%">
+      <stop offset="0" stop-color="#8fdcff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8fdcff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="220" y1="110" x2="620" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaf6ff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#8fdcff" stop-opacity=".3"/>
+    </linearGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#b9e1ff" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <ellipse cx="390" cy="255" rx="305" ry="215" fill="url(#glow)"/>
+  <g stroke="url(#line)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="390" cy="250" r="154"/>
+    <circle cx="390" cy="250" r="122" stroke-opacity=".45"/>
+    <circle cx="390" cy="250" r="90" stroke-opacity=".3"/>
+    <circle cx="390" cy="250" r="26"/>
+    <circle cx="390" cy="250" r="9" stroke-opacity=".55"/>
+    <path d="M618 116l-46 30-18 92 18 74 46 30" stroke-opacity=".85"/>
+    <circle cx="618" cy="116" r="14" stroke-opacity=".7"/>
+    <circle cx="618" cy="342" r="14" stroke-opacity=".7"/>
+    <path d="M574 238h42" stroke-opacity=".75"/>
+    <circle cx="566" cy="238" r="7" stroke-opacity=".75"/>
+    <path d="M250 128v-28M530 128v-28M250 172v-20M530 172v-20" stroke-opacity=".38"/>
+    <path d="M240 386h44M274 366h44M308 386h44" stroke-opacity=".5"/>
+    <path d="M516 386h44M550 366h44M584 386h44" stroke-opacity=".5"/>
+  </g>
+  <g fill="#b9e1ff">
+    <circle cx="390" cy="96" r="3.5" fill-opacity=".7"/>
+    <circle cx="250" cy="128" r="3.5" fill-opacity=".55"/>
+    <circle cx="530" cy="128" r="3.5" fill-opacity=".55"/>
+    <circle cx="674" cy="228" r="3" fill-opacity=".55"/>
+    <circle cx="112" cy="258" r="3" fill-opacity=".55"/>
+  </g>
+</svg>
