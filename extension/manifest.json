@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Cybersertex Deep Website Vulnerability Scanner",
+  "version": "1.5.0",
+  "description": "Professional OWASP Top 10 vulnerability intelligence with automatic detection, live browser monitor dashboard, category-wise TP/FP/TN/FN matrix, enterprise assessment reports, version disclosure and full-page real-time monitoring. For authorized testing only.",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Cybersertex Deep Vulnerability Scan",
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "storage",
+    "webRequest",
+    "cookies"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}
