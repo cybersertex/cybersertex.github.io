@@ -1,0 +1,24 @@
+{
+  "name": "Cybersertex — Repair. Build. Protect.",
+  "short_name": "Cybersertex",
+  "description": "Computer repair, custom PC builds, data recovery, cybersecurity, software development and IT support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05080e",
+  "theme_color": "#05080e",
+  "icons": [
+    {
+      "src": "assets/favicon/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
